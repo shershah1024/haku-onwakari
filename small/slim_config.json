@@ -1,0 +1,91 @@
+{
+  "model_type": "haku_onwakari_small",
+  "source_base_model": "google/embeddinggemma-2",
+  "source_base_licence": "Apache 2.0 (https://huggingface.co/google/embeddinggemma-2)",
+  "training_data_licences": [
+    "CC BY 4.0",
+    "CC0 1.0",
+    "CC BY-SA 4.0 (head)"
+  ],
+  "stripped_components": [
+    "language_model (542.0 MB)",
+    "vision_tower (334.7 MB)",
+    "audio_tower.output_proj (3.15 MB)",
+    "embed_audio (1.57 MB)",
+    "embed_vision (0.79 MB)"
+  ],
+  "kept_audio_layers": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "tapped_audio_layers": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    11
+  ],
+  "audio_config": {
+    "transformers_version": "5.22.1",
+    "architectures": null,
+    "output_hidden_states": false,
+    "return_dict": true,
+    "dtype": "float32",
+    "chunk_size_feed_forward": 0,
+    "is_encoder_decoder": false,
+    "id2label": {
+      "0": "LABEL_0",
+      "1": "LABEL_1"
+    },
+    "label2id": {
+      "LABEL_0": 0,
+      "LABEL_1": 1
+    },
+    "problem_type": null,
+    "hidden_size": 1024,
+    "num_hidden_layers": 12,
+    "num_attention_heads": 8,
+    "hidden_act": "silu",
+    "subsampling_conv_channels": [
+      128,
+      32
+    ],
+    "conv_kernel_size": 5,
+    "residual_weight": 0.5,
+    "attention_chunk_size": 12,
+    "attention_context_left": 13,
+    "attention_context_right": 0,
+    "attention_logit_cap": 50.0,
+    "attention_invalid_logits_value": -1000000000.0,
+    "use_clipped_linears": true,
+    "rms_norm_eps": 1e-06,
+    "gradient_clipping": 10000000000.0,
+    "output_proj_dims": 1536,
+    "initializer_range": 0.02,
+    "_name_or_path": "",
+    "model_type": "gemma4_audio",
+    "output_attentions": false
+  },
+  "mel_config": {
+    "sample_rate": 16000,
+    "frame_length": 320,
+    "hop_length": 160,
+    "fft_length": 512,
+    "n_mels": 128
+  },
+  "trunk_dtype": "bfloat16",
+  "head_arch": "8L Transformer (d=768, 12h, ff=3072, 2x upsample 25->50fps, 59.5M params)",
+  "vocab_size": 552,
+  "release_licence": "CC-BY-SA-4.0 (audio trunk Apache-2.0)"
+}

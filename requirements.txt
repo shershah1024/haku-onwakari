@@ -1,0 +1,6 @@
+torch>=2.4
+transformers>=5.19
+safetensors
+soundfile
+numpy
+huggingface_hub
