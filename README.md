@@ -9,6 +9,7 @@ Multilingual speech-to-IPA (International Phonetic Alphabet) phone recognition i
 - **Hugging Face weights:** [ShahirHF/haku-onwakari-large](https://huggingface.co/ShahirHF/haku-onwakari-large) (`Apache-2.0`) · [ShahirHF/haku-onwakari-small](https://huggingface.co/ShahirHF/haku-onwakari-small) (`CC-BY-SA-4.0`)
 - **Core ML packages (Apple Silicon):** [GitHub Release v1.0](https://github.com/shershah1024/haku-onwakari/releases/tag/v1.0)
 - **Per-language results:** [haku.sh/models/onwakari/languages](https://haku.sh/models/onwakari/languages) · [LANGUAGES.md](./LANGUAGES.md)
+- **Launch announcement:** [X post](https://x.com/TslShahir/status/2128148122320961761) · [@TslShahir](https://x.com/TslShahir)
 
 ### Benchmark overview (PanPhon PFER %, lower is better)
 
